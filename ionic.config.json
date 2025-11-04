@@ -1,0 +1,7 @@
+{
+  "name": "coba-coba",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
